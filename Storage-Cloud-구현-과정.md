@@ -22,4 +22,9 @@ MVC 패턴은 Model-view-controller로 구성되어 사용자 인터페이스, �
   * 규칙1. Model이나 View에 대해서 알고 있어야 한다.
   * 규칙2. Model이나 View의 변경을 모니터링 해야 한다. 
 ## [2024.01.23]  
-![image](https://github.com/Hwangwoosam/Back-EndProject/assets/61729954/f05272b6-c732-496e-9a74-b10b9339326e)
+![image](https://github.com/Hwangwoosam/Back-EndProject/assets/61729954/f05272b6-c732-496e-9a74-b10b9339326e)  
+
+## [20224.01.24]
+Metadata 속성 변경  
+1. 기존에는 filePath, originalPath로 두 속성 모두 경로 + 파일명으로 저장되어있는데 이 경우 경로가 중복되어 저장되므로  
+filePath = 경로, fileName = 기존 파일명, originalPath -> originalName = 저장될 파일명으로 수정  
