@@ -26,5 +26,4 @@ MVC 패턴은 Model-view-controller로 구성되어 사용자 인터페이스, �
 
 ## [20224.01.24]
 Metadata 속성 변경  
-1. 기존에는 filePath, originalPath로 두 속성 모두 경로 + 파일명으로 저장되어있는데 이 경우 경로가 중복되어 저장되므로  
-filePath = 경로, fileName = 기존 파일명, originalPath -> originalName = 저장될 파일명으로 수정  
+1. 기존에는 filePath, originalPath로 두 속성 모두 경로 + 파일명으로 저장되어있는데 이 경우 경로가 중복되어 저장되므로 filePath = 경로, fileName = 기존 파일명, originalPath -> originalName = 저장될 파일명으로 수정  
