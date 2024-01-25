@@ -24,8 +24,13 @@ MVC 패턴은 Model-view-controller로 구성되어 사용자 인터페이스, �
 ## [2024.01.23]  
 ![image](https://github.com/Hwangwoosam/Back-EndProject/assets/61729954/f05272b6-c732-496e-9a74-b10b9339326e)  
 
-## [20224.01.24]
+## [2024.01.24]
 Metadata 속성 변경  
 ![image](https://github.com/Hwangwoosam/Back-EndProject/assets/61729954/9537457a-fd85-4641-97c1-d0253e5a7d50)
 
 1. 기존에는 filePath, originalPath로 두 속성 모두 경로 + 파일명으로 저장되어있는데 이 경우 경로가 중복되어 저장되므로 filePath = 경로, fileName = 기존 파일명, originalPath -> originalName = 저장될 파일명으로 수정  
+
+## [2024.01.25]
+파일 업로드 및 삭제, 다운로드 기능 추가
+우선 사용자 정보는 사용자 입력으로  업로드 페이지에서 입력 받은 후 리다이렉트 또는 페이지 이동시 사용자 이름을 넘기기로 결정  
+다운로드 버튼은 홈페이지의 사용자 이름과 파일DB에 저장된 사용자 이름이 같을 시에만 버튼을 활성화하기로 임시 결정
